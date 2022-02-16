@@ -1,7 +1,7 @@
 To clone or record IR signals, follow the steps given in below:
 
 1. Connect 24C32/24LC32 EEPROM, 4×4 matrix keypad, and power source to the IR Clone module.
-2. [Based on the power source change _JP101_ jumper](Wiring-layouts).
+2. Based on the power source [change _JP101_ jumper](Wiring-layouts).
 3. Close _JP202_ jumper.
 
 ![JP202 Jumper](images/jp202-jumper.jpg)
