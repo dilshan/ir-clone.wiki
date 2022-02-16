@@ -26,3 +26,4 @@ The following tables contain components needed to assemble the IR Cloner module.
 | J102, JP202                        | 2.54mm 2-pin header          |                                                               | 2        |                                                               |
 | J202                               | 2.54mm 8-pin header          | Right angle 90 degree bent type                               | 1        |                                                               |
 | JP101                              | 2.54mm 3-pin header          |                                                               | 1        |                                                               |
+| U302                               | 8 way DIP IC socket          |   					     | 1 |  |
