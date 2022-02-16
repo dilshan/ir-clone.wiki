@@ -6,13 +6,13 @@ The software application provides options to decode captured data and generate n
 
 ## Contents
 
-- Bill of materials
-- Printed circuit board
-- Soldering and assembling
-- Firmware
-- Wiring layouts
-- Cloning the remote control
-- Transfer recordings to the PC
-- Dimensions and measurements
-- Schematic
-- License
+- [Bill of materials](Bill-of-materials)
+- [Printed circuit board](Printed-circuit-board)
+- [Soldering and assembling](Soldering-and-assembling)
+- [Firmware](Firmware)
+- [Wiring layouts](Wiring-layouts)
+- [Cloning the remote control](Cloning-the-remote-control)
+- [Transfer recordings to the PC](Transfer-recordings-to-the-PC)
+- [Dimensions and measurements](Dimensions-and-measurements)
+- [Schematic](https://github.com/dilshan/ir-clone/blob/main/design/ir-signalgen-lite.pdf)
+- [License](License)
