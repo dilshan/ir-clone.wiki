@@ -1,0 +1,1 @@
+The following diagram illustrates the test setup with the 4×4 Matrix Keypad module.
