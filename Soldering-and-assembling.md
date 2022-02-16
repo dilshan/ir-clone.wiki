@@ -5,7 +5,7 @@ The most recommended soldering order lists in below:
 1. Solder the STM8S003F3 microcontroller.
 2. Solder all SMD capacitors.
 3. Solder all the SMD resistors except _RN201_ (22K × 4 resistor network).
-4. Connect ST-Link/V2 programmer to the PCB and flash the microcontroller
+4. Connect ST-Link/V2 programmer to the PCB and [flash the microcontroller](Firmware)
 5. Solder _RN201_ (22K × 4 resistor network).
 6. Solder the _U101_ (AMS1117-3.3) voltage regulator and MMBT3904 transistors.
 7. Solder the 2.54mm, 8-pin IC base to _U302_. 
