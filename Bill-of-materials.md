@@ -27,3 +27,8 @@ The following tables contain components needed to assemble the IR Cloner module.
 | J202                               | 2.54mm 8-pin header          | Right angle 90 degree bent type                               | 1        |                                                               |
 | JP101                              | 2.54mm 3-pin header          |                                                               | 1        |                                                               |
 | U302                               | [8 way DIP IC socket](https://s.click.aliexpress.com/e/_9xYaPZ)          |   					     | 1 |  |
+
+In addition to the above components, the following modules and tools are required to test this module:
+
+- [4×4 Matrix Keypad module](https://s.click.aliexpress.com/e/_Aswnor)
+- [CH341A EEPROM Programmer](https://s.click.aliexpress.com/e/_As688x)
