@@ -33,3 +33,5 @@ In addition to the above components, the following modules and tools are require
 - [4×4 Matrix Keypad module](https://s.click.aliexpress.com/e/_Aswnor)
 - [CH341A EEPROM programmer](https://s.click.aliexpress.com/e/_As688x)
 - [2 × 2.54mm Jumper caps](https://s.click.aliexpress.com/e/_AnpONN)
+- [8 × Female - to - Female DuPont wire](https://s.click.aliexpress.com/e/_9hJIC3)
+- 5V DC Power supply or 3V battery pack
