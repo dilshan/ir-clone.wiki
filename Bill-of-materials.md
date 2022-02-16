@@ -2,11 +2,11 @@ The following tables contain components needed to assemble the IR Cloner module.
 
 | Designator                         | Value                        | Package                                                       | Quantity | Datasheet                                                     |
 |------------------------------------|------------------------------|---------------------------------------------------------------|----------|---------------------------------------------------------------|
-| C101                               | 10µF / 16V                   | 5.0mm Radial electrolytic capacitor (THT)                     | 1        |                                                               |
+| C101                               | [10µF / 16V](https://s.click.aliexpress.com/e/_AZNonZ)                   | 5.0mm Radial electrolytic capacitor (THT)                     | 1        |                                                               |
 | C102, C103, C202, C204, C301, C302 | 0.1µF                        | SMD 0805                                                      | 6        |                                                               |
-| C104                               | 4.7µF / 16V                  | 5.0mm Radial electrolytic capacitor (THT)                     | 1        |                                                               |
+| C104                               | [4.7µF / 16V](https://s.click.aliexpress.com/e/_AZNonZ)                 | 5.0mm Radial electrolytic capacitor (THT)                     | 1        |                                                               |
 | C201                               | 1µF / 16V                    | SMD 0805                                                      | 1        |                                                               |
-| C203                               | 1µF                          | 5.0mm Radial electrolytic capacitor (THT)                     | 1        |                                                               |
+| C203                               | [1µF](https://s.click.aliexpress.com/e/_AZNonZ)                         | 5.0mm Radial electrolytic capacitor (THT)                     | 1        |                                                               |
 | R201, R303                         | 10KΩ                         | SMD 0805                                                      | 2        |                                                               |
 | R202                               | 1KΩ                          | SMD 0805                                                      | 1        |                                                               |
 | R301, R302, R305                   | 4.7KΩ                        | SMD 0805                                                      | 3        |                                                               |
