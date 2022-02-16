@@ -30,6 +30,7 @@ The following tables contain components needed to assemble the IR Cloner module.
 
 In addition to the above components, the following modules and tools are required to test this unit:
 
+- [ST-Link/V2 programmer](https://www.st.com/en/development-tools/st-link-v2.html)
 - [4×4 Matrix Keypad module](https://s.click.aliexpress.com/e/_Aswnor)
 - [CH341A EEPROM programmer](https://s.click.aliexpress.com/e/_As688x)
 - [2 × 2.54mm Jumper caps](https://s.click.aliexpress.com/e/_AnpONN)
