@@ -1,4 +1,4 @@
-The IR Cloner board uses both surface-mounted and through-hole type components. To minimize soldering difficulties, we recommended soldering all the SMD components at the beginning.
+The IR Clone board uses both surface-mounted and through-hole type components. To minimize soldering difficulties, we recommended soldering all the SMD components at the beginning.
 
 The most recommended soldering order lists in below:
 
