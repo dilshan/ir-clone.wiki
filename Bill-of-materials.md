@@ -24,7 +24,7 @@ The following tables contain components needed to assemble the IR Cloner module.
 | SW201                              | [6.0mm × 6.0mm tactile switch](https://s.click.aliexpress.com/e/_9A5Pp1) |                                                               | 1        |                                                               |
 | J101                               | [3.5mm 2-pin screw terminal](https://s.click.aliexpress.com/e/_AS9s55)         |                                                               | 1        |                                                               |
 | J102, JP202                        | 2.54mm 2-pin header          |                                                               | 2        |                                                               |
-| J202                               | 2.54mm 8-pin header          | Right angle 90 degree bent type                               | 1        |                                                               |
+| J202                               | 2.54mm 8-pin header          | Right angle 90° bent type                               | 1        |                                                               |
 | JP101                              | 2.54mm 3-pin header          |                                                               | 1        |                                                               |
 | U302                               | [8 way DIP IC socket](https://s.click.aliexpress.com/e/_9xYaPZ)          |   					     | 1 |  |
 
