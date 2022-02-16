@@ -16,8 +16,10 @@ The parameters which we used to manufacture the PCB is in the below table:
 3D model of the PCB is illustrated below:
 
 **Front view:**
+
 ![PCB top track layout](images/ir-clone-pcb-front-m.jpg)
 
 **Back view:**
+
 ![PCB bottom track layout](images/ir-clone-pcb-back-m.jpg)
 
