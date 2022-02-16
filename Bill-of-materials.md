@@ -1,3 +1,5 @@
+The following tables contain components needed to assemble the IR Cloner module. To overcome the PCB manufacturing cost, and reduce the board size, we employ many surface-mounted components into this module.
+
 | Designator                         | Value                        | Package                                                       | Quantity | Datasheet                                                     |
 |------------------------------------|------------------------------|---------------------------------------------------------------|----------|---------------------------------------------------------------|
 | C101                               | 10µF / 16V                   | 5.0mm Radial electrolytic capacitor (THT)                     | 1        |                                                               |
